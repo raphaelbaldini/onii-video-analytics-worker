@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "onii-video-analytics-worker"
+version = "0.1.0"
+description = "Video analytics worker for SQS-driven processing pipeline"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "boto3>=1.34.0",
+  "opencv-python-headless>=4.10.0.84",
+  "numpy>=1.26.0",
+  "ultralytics>=8.3.0",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
